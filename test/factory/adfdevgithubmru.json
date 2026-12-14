@@ -1,0 +1,16 @@
+{
+	"name": "adfdevgithubmru",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "f19ee92e-2755-4680-a060-8390cf96831a",
+		"tenantId": "0fdf2919-46ec-44d6-abec-daff282e7138"
+	}
+}
