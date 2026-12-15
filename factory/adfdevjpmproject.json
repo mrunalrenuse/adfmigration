@@ -1,0 +1,16 @@
+{
+	"name": "adfdevjpmproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "addf8906-e4d2-4110-8807-66106c8e7cea",
+		"tenantId": "0fdf2919-46ec-44d6-abec-daff282e7138"
+	}
+}

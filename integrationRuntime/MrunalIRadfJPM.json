@@ -1,0 +1,12 @@
+{
+	"name": "MrunalIRadfJPM",
+	"properties": {
+		"type": "SelfHosted",
+		"typeProperties": {
+			"linkedInfo": {
+				"resourceId": "/subscriptions/65284844-2ab7-4518-af3e-9373756e3436/resourcegroups/rg_dev_demo/providers/Microsoft.DataFactory/factories/adfdevdemoproject1/integrationruntimes/MrunalIR",
+				"authorizationType": "Rbac"
+			}
+		}
+	}
+}
