@@ -1,0 +1,21 @@
+{
+	"name": "LS_SQLMigration",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "localhost\\SQLEXPRESS",
+			"database": "sqlmigration",
+			"encrypt": "optional",
+			"trustServerCertificate": false,
+			"authenticationType": "Windows",
+			"userName": "LAPTOP-Q3QL1H4O\\91937",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJlODc1MmVhNS1mZmQ0LTQ4ZTYtOGQwOC01MDQ4MzBmYWNiNDgiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "MrunalIRadfJPM",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
