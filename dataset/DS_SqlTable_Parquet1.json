@@ -1,0 +1,24 @@
+{
+	"name": "DS_SqlTable_Parquet1",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_SqlTable_Parquet1",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"Table_Name": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileSystem": "sqlmigrationcontainer"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	}
+}
