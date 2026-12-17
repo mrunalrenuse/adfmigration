@@ -1,0 +1,91 @@
+{
+	"$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"type": "string",
+			"metadata": "Data Factory name",
+			"defaultValue": "adfdevjpmproject"
+		},
+		"LS_SQLMigration_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_SQLMigration'"
+		},
+		"LS_SqlTable_Parquet1_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_SqlTable_Parquet1'"
+		},
+		"LS_SQLMigration_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "localhost\\SQLEXPRESS"
+		},
+		"LS_SQLMigration_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "sqlmigration"
+		},
+		"LS_SQLMigration_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "LAPTOP-Q3QL1H4O\\91937"
+		},
+		"LS_SqlTable_Parquet1_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevjpmproject.dfs.core.windows.net/"
+		},
+		"MrunalIRadfJPM_properties_typeProperties_linkedInfo_resourceId": {
+			"type": "string",
+			"defaultValue": "/subscriptions/65284844-2ab7-4518-af3e-9373756e3436/resourcegroups/rg_dev_demo/providers/Microsoft.DataFactory/factories/adfdevdemoproject1/integrationruntimes/MrunalIR"
+		},
+		"containerUri": {
+			"type": "string",
+			"metadata": "URI to storage account containing linked ARM templates"
+		},
+		"containerSasToken": {
+			"type": "string",
+			"metadata": "Sas token to storage account containing linked ARM templates"
+		}
+	},
+	"variables": {
+		"factoryId": "[concat('Microsoft.DataFactory/factories/', parameters('factoryName'))]"
+	},
+	"resources": [
+		{
+			"name": "adfdevjpmproject_ArmTemplate_0",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_0.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"LS_SQLMigration_password": {
+						"value": "[parameters('LS_SQLMigration_password')]"
+					},
+					"LS_SqlTable_Parquet1_accountKey": {
+						"value": "[parameters('LS_SqlTable_Parquet1_accountKey')]"
+					},
+					"MrunalIRadfJPM_properties_typeProperties_linkedInfo_resourceId": {
+						"value": "[parameters('MrunalIRadfJPM_properties_typeProperties_linkedInfo_resourceId')]"
+					},
+					"LS_SQLMigration_properties_typeProperties_server": {
+						"value": "[parameters('LS_SQLMigration_properties_typeProperties_server')]"
+					},
+					"LS_SQLMigration_properties_typeProperties_database": {
+						"value": "[parameters('LS_SQLMigration_properties_typeProperties_database')]"
+					},
+					"LS_SQLMigration_properties_typeProperties_userName": {
+						"value": "[parameters('LS_SQLMigration_properties_typeProperties_userName')]"
+					},
+					"LS_SqlTable_Parquet1_properties_typeProperties_url": {
+						"value": "[parameters('LS_SqlTable_Parquet1_properties_typeProperties_url')]"
+					}
+				}
+			},
+			"dependsOn": []
+		}
+	]
+}

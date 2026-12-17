@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfdevjpmproject"
+		},
+		"LS_SQLMigration_password": {
+			"value": ""
+		},
+		"LS_SqlTable_Parquet1_accountKey": {
+			"value": ""
+		},
+		"LS_SQLMigration_properties_typeProperties_server": {
+			"value": "localhost\\SQLEXPRESS"
+		},
+		"LS_SQLMigration_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_SQLMigration_properties_typeProperties_userName": {
+			"value": "LAPTOP-Q3QL1H4O\\91937"
+		},
+		"LS_SqlTable_Parquet1_properties_typeProperties_url": {
+			"value": "https://adlsdevjpmproject.dfs.core.windows.net/"
+		},
+		"MrunalIRadfJPM_properties_typeProperties_linkedInfo_resourceId": {
+			"value": "/subscriptions/65284844-2ab7-4518-af3e-9373756e3436/resourcegroups/rg_dev_demo/providers/Microsoft.DataFactory/factories/adfdevdemoproject1/integrationruntimes/MrunalIR"
+		}
+	}
+}
