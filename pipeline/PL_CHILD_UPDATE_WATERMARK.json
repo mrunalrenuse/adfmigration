@@ -18,19 +18,31 @@
 					"storedProcedureName": "[dbo].[UpdateWatermark]",
 					"storedProcedureParameters": {
 						"MaxValue": {
-							"value": "",
+							"value": {
+								"value": "@int(pipeline().parameters.MaxValue)",
+								"type": "Expression"
+							},
 							"type": "Int64"
 						},
 						"TableName": {
-							"value": "",
+							"value": {
+								"value": "@pipeline().parameters.TableName",
+								"type": "Expression"
+							},
 							"type": "String"
 						},
 						"TableSchema": {
-							"value": "",
+							"value": {
+								"value": "@pipeline().parameters.TableSchema",
+								"type": "Expression"
+							},
 							"type": "String"
 						},
 						"WatermarkColumn": {
-							"value": "",
+							"value": {
+								"value": "@pipeline().parameters.WatermarkColumn",
+								"type": "Expression"
+							},
 							"type": "String"
 						}
 					}
@@ -49,6 +61,9 @@
 				"type": "string"
 			},
 			"WatermarkColumn": {
+				"type": "string"
+			},
+			"MaxValue": {
 				"type": "string"
 			}
 		},

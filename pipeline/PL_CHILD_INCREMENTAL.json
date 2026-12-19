@@ -125,6 +125,35 @@
 									}
 								}
 							]
+						},
+						{
+							"name": "EXEC_UPDATE_WATERMARK",
+							"type": "ExecutePipeline",
+							"dependsOn": [
+								{
+									"activity": "COPYSQL_FULL_INCTLOAD_TABLES",
+									"dependencyConditions": [
+										"Succeeded"
+									]
+								}
+							],
+							"policy": {
+								"secureInput": false
+							},
+							"userProperties": [],
+							"typeProperties": {
+								"pipeline": {
+									"referenceName": "PL_CHILD_UPDATE_WATERMARK",
+									"type": "PipelineReference"
+								},
+								"waitOnCompletion": true,
+								"parameters": {
+									"TableSchema": "@pipeline().parameters.TableSchema",
+									"TableName": "@pipeline().parameters.TableName",
+									"WatermarkColumn": "@pipeline().parameters.WatermarkColumn",
+									"MaxValue": "@string(activity('LKUP_MAX_VALUE').output.firstRow.MaxValue)"
+								}
+							}
 						}
 					]
 				}
